@@ -553,7 +553,7 @@ ${template}
 
 ${instruction ? `추가 지시사항:\n${instruction}\n\n` : ''}위 양식의 구조와 형식을 참고하여 새로운 제안서를 작성해주세요.`;
 
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:streamGenerateContent?key=${apiKey}&alt=sse`;
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:streamGenerateContent?key=${apiKey}&alt=sse`;
 
     try {
       const response = await fetch(url, {
